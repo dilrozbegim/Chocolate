@@ -1,0 +1,195 @@
+@import url("https://fonts.googleapis.com/css?family=Poppins:200,300,400,500,600,700,800,900&display=swap");
+* {
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh; /* sahifa balandligini ikki baravar qilamiz */
+}
+ 
+.content {
+  position: relative;
+  z-index: 1;
+  font-size: 4em;
+  letter-spacing: 2px;
+  color: #fff;
+}
+
+nav{
+    position: sticky;
+    top: 0;
+    left: 45px;
+    width: 55%;
+    height: 50px;
+    background: #d1774d;
+    border-radius: 0 0 10px 10px;
+    display: flex;
+    align-items: center;
+    z-index: 1000;
+    margin-top: -45px;
+    margin-left: 280px;
+    padding-left: 60px; /* logo joyi */
+}
+
+/* LOGO */
+.logo{
+    position: absolute;
+    left: -30px;
+    width: 90px;
+    height: 90px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.logo-text{
+    position: absolute;
+    top: 80%;
+    left: 55%;
+    transform: translate(-50%, -50%);
+    color: #743416;
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 0 0 5px white;
+    pointer-events: none;
+    font-family: Pacifico, sans-serif;
+}
+
+nav a{
+    position: relative;
+    display: inline-block;
+    font-size: lem;
+    font-weight: 500;
+    color:white;
+    text-decoration: none;
+    padding: 0 23px;
+    z-index: 1;
+}
+
+nav span{
+    position:absolute;
+    top: 0;
+    left:0;
+    width:95px;
+    height: 100%;
+    background: linear-gradient(45 deg,#194b4f,#33fffc);
+    border-radius:10px;
+    transition: 0.5s;
+}
+
+nav a:nth-child(1):hover~span{
+    left:0px;
+}
+nav a:nth-child(2):hover~span{
+    left:90px;
+}
+nav a:nth-child(3):hover~span{
+    left:180px;
+}
+nav a:nth-child(4):hover~span{
+    left:275px;
+}
+nav a:nth-child(5):hover~span{
+    left:380px;
+}
+
+@import url('https://fonts.googleapis.com/css?family=Roboto+Slab:100,300,400,700');
+@import url('https://fonts.googleapis.com/css?family=Raleway:300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i');
+
+*{
+  box-sizing: border-box;
+}
+
+
+
+
+#myVideo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -1;
+  pointer-events: none; /* 🔴 MUHIM */
+}
+.main {
+  margin-top: 60vh; /* video balandligi bilan bir xil */
+  position: relative;
+  z-index: 5;
+}
+
+/* MATN videoning ustida turadi */
+.content {
+  position: relative;
+  z-index:10;
+  padding:40px;
+  color:white;
+  text-shadow:0 0 10px black;
+}
+
+.overlay { margin-bottom:50px; }
+
+.info { padding:25px; border-radius:12px; }
+
+.info h1 { font-size:40px; }
+.info p { font-size:20px; line-height:1.6; }
+
+
+.neu-button {
+  background-color: #e0e0e0;
+  border-radius: 50px;
+  box-shadow: inset 4px 4px 10px #bcbcbc, inset -4px -4px 10px #ffffff;
+  color: #4d4d4d;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 15px 40px;
+  transition: all 0.2s ease-in-out;
+  border: 2px solid rgb(206, 206, 206);
+  margin-top: 30px;
+}
+
+.neu-button:hover {
+  box-shadow: inset 2px 2px 5px #bcbcbc, inset -2px -2px 5px #ffffff, 2px 2px 5px #bcbcbc, -2px -2px 5px #ffffff;
+}
+
+.neu-button:focus {
+  outline: none;
+  box-shadow: inset 2px 2px 5px #bcbcbc, inset -2px -2px 5px #ffffff, 2px 2px 5px #bcbcbc, -2px -2px 5px #ffffff;
+}
+
+/* Telefonlar uchun maxsus sozlama */
+@media (max-width: 600px) {
+    .card {
+        width: 90%;       /* Telefonda ekran kengligini ko'proq egallaydi */
+    }
+    
+    #myVideo {
+        height: 50vh;     /* Telefonda video balandligini biroz kamaytirish */
+    }
+}
+
+.music-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    padding: 10px;
+    border-radius: 50px;
+    cursor: pointer;
+    background: #5d4037; /* Shokolad rangi */
+    color: white;
+}

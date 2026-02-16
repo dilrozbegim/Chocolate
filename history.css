@@ -1,0 +1,90 @@
+body{
+    font-family: Pacifico, sans-serif;
+    background: #fff6ef;
+    padding: 30px;
+    color: #4a2c1a;
+}
+
+h1{
+    text-align: center;
+    color: #7a3e1d;
+    font-family: Pacifico, sans-serif;
+}
+
+p{
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-family: Pacifico, sans-serif;
+}
+
+ol li{
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+/* ===== Yangi qo‘shilgan qism ===== */
+.content {
+    display: flex;
+    align-items: flex-start; /* matn rasm bilan yuqori qator bo‘lsin */
+    gap: 25px;               /* rasm va matn orasidagi masofa */
+}
+
+.content img {
+    width: 220px;       /* rasm o‘lchami */
+    height: auto;
+    border-radius: 15px; /* agar rasmni biroz yumaloq qilish kerak bo‘lsa */
+}
+
+
+.pcontent img {
+    width:220px;
+    height: auto;
+    border-radius:15px;
+    margin-left: 1000px;
+    margin-top:-70px;
+}
+
+.text {
+    max-width: 950px;   /* matn kengligi cheklangan bo‘lsin */
+}
+.textt {
+    max-width: 850px;   /* matn kengligi cheklangan bo‘lsin */
+    margin-left: 180px;
+    margin-top: -420px;
+}
+
+
+.neu-button {
+  background-color: #e0e0e0;
+  border-radius: 50px;
+  box-shadow: inset 4px 4px 10px #bcbcbc, inset -4px -4px 10px #ffffff;
+  color: #4d4d4d;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 15px 40px;
+  transition: all 0.2s ease-in-out;
+  border: 2px solid rgb(206, 206, 206);
+  margin-top: 30px;
+}
+
+.neu-button:hover {
+  box-shadow: inset 2px 2px 5px #bcbcbc, inset -2px -2px 5px #ffffff, 2px 2px 5px #bcbcbc, -2px -2px 5px #ffffff;
+}
+
+.neu-button:focus {
+  outline: none;
+  box-shadow: inset 2px 2px 5px #bcbcbc, inset -2px -2px 5px #ffffff, 2px 2px 5px #bcbcbc, -2px -2px 5px #ffffff;
+}
+
+/* Telefonlar uchun maxsus sozlama */
+@media (max-width: 600px) {
+    .card {
+        width: 90%;       /* Telefonda ekran kengligini ko'proq egallaydi */
+    }
+    
+    #myVideo {
+        height: 50vh;     /* Telefonda video balandligini biroz kamaytirish */
+    }
+}
+

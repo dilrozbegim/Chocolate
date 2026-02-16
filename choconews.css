@@ -1,0 +1,120 @@
+body{
+    font-family: Pacifico, sans-serif;
+    background: #fff6ef;
+    padding: 30px;
+    color: #4a2c1a;
+}
+
+h1{
+    color: #7a3e1d;
+    text-align: center;
+}
+
+h2, h3{
+    margin: 6px 0;
+}
+
+ul{
+    padding-left: 18px;
+}
+
+/* ===== BLOK ===== */
+.content{
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin-bottom: 120px;
+}
+
+/* RASM */
+.content img{
+    width: 400px;
+    height: auto;
+}
+
+/* MATN */
+.text{
+    max-width: 950px;
+}
+
+/* NARX */
+.price{
+    margin-top: 25px;
+}
+
+/* FLAVOURS */
+.flavours{
+    margin-top: 20px;
+}
+
+/* MASS INFO */
+.info{
+    margin-top: 20px;
+}
+
+/* CHAP / O‘NG */
+.left, .right {
+  width: 50%;
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 10px;
+  font-size: 13px;
+    font-family: 'Pacifico', cursive;
+
+}
+
+.left p {
+  margin: 5px 0;
+    font-family: 'Pacifico', cursive;
+
+}
+.left {
+  font-family: 'Pacifico', cursive;
+}
+
+.right ul {
+  padding-left: 15px;
+  margin: 5px 0 0;
+    font-family: 'Pacifico', cursive;
+
+}
+
+.right li {
+  list-style: circle;
+  font-size: 13px;
+    font-family: 'Pacifico', cursive;
+
+}
+.neu-button {
+  background-color: #e0e0e0;
+  border-radius: 50px;
+  box-shadow: inset 4px 4px 10px #bcbcbc, inset -4px -4px 10px #ffffff;
+  color: #4d4d4d;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 15px 40px;
+  transition: all 0.2s ease-in-out;
+  border: 2px solid rgb(206, 206, 206);
+  margin-top: 30px;
+}
+
+.neu-button:hover {
+  box-shadow: inset 2px 2px 5px #bcbcbc, inset -2px -2px 5px #ffffff, 2px 2px 5px #bcbcbc, -2px -2px 5px #ffffff;
+}
+
+.neu-button:focus {
+  outline: none;
+  box-shadow: inset 2px 2px 5px #bcbcbc, inset -2px -2px 5px #ffffff, 2px 2px 5px #bcbcbc, -2px -2px 5px #ffffff;
+}
+
+/* Telefonlar uchun maxsus sozlama */
+@media (max-width: 600px) {
+    .card {
+        width: 90%;       /* Telefonda ekran kengligini ko'proq egallaydi */
+    }
+    
+    #myVideo {
+        height: 50vh;     /* Telefonda video balandligini biroz kamaytirish */
+    }
+}
+

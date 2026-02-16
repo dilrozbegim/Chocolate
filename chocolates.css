@@ -1,0 +1,295 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+* {
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 200vh; /* sahifa balandligini ikki baravar qilamiz */
+}
+ 
+.content {
+  position: relative;
+  z-index: 1;
+  font-size: 4em;
+  letter-spacing: 2px;
+  color: #fff;
+}
+
+
+/* From Uiverse.io by xopc333 */
+.button {
+  display: block;
+  position: relative;
+  width: 56px;
+  height: 56px;
+  margin: 0;
+  overflow: hidden;
+  outline: none;
+  background-color: transparent;
+  cursor: pointer;
+  border: 0;
+}
+
+/* HALQA */
+.button:before,
+.button:after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  inset: 7px;
+}
+
+.button:before {
+  border: 4px solid #d1774d;
+  transition: opacity 0.4s cubic-bezier(0.77, 0, 0.175, 1) 80ms,
+    transform 0.5s cubic-bezier(0.455, 0.03, 0.515, 0.955) 80ms;
+}
+
+.button:after {
+  border: 4px solid #b46845;
+  transform: scale(1.3);
+  opacity: 0;
+  transition: opacity 0.4s cubic-bezier(0.165, 0.84, 0.44, 1),
+    transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* HOVER */
+.button:hover:before,
+.button:focus:before {
+  opacity: 0;
+  transform: scale(0.7);
+}
+
+.button:hover:after,
+.button:focus:after {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* STRELKA QUTISI */
+.button-box {
+  display: flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: transform 0.4s;
+}
+
+/* STRELKA */
+.button-elem {
+  display: block;
+  width: 20px;
+  height: 20px;
+  margin: 17px 18px 0 18px;
+  transform: rotate(180deg);
+
+  /* STRELKA RANGI */
+  fill: #b46845;
+  stroke: #b46845;
+}
+
+/* STRELKA HARAKATI */
+.button:hover .button-box,
+.button:focus .button-box {
+  transform: translateX(-56px);
+}
+.button-elem {
+  display: block;
+  width: 20px;
+  height: 20px;
+  margin: 17px 18px 0 18px;
+  transform: rotate(180deg);
+
+  /* MANA SHU MUHIM */
+  color: #b46845;
+}
+
+/* VIDEO butun ekranni qoplaydi */
+/* VIDEO butun ekranni qoplaydi */
+#myVideo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60vh;
+  object-fit: cover;
+  z-index: -1;
+  pointer-events: none; /* 🔴 MUHIM */
+}
+.main {
+  margin-top: 60vh; /* video balandligi bilan bir xil */
+  position: relative;
+  z-index: 5;
+}
+
+
+
+/* MATN videoning ustida turadi */
+
+.content {
+  position: relative;
+  z-index: 10;
+  padding: 40px;
+
+  margin-top: 60vh;   /* 🔴 ENG MUHIM JOY */
+  color: white;
+  text-shadow: 0 0 10px black;
+}
+
+
+.overlay { margin-bottom:50px; }
+
+.info { padding:25px; border-radius:12px; }
+
+.info h1 { font-size:40px; }
+.info p { font-size:20px; line-height:1.6; }
+
+
+.card {
+  width: 260px;
+  height: 460px;
+  border-radius: 30px;
+  background: #f5f5f5;
+  padding: 20px;
+  text-align: center;
+  font-family: 'Pacifico', cursive;
+  margin-top: 300px;
+  margin-left: 45px;
+}
+
+/* NOM */
+.card-title {
+  font-size: 22px;
+  margin-bottom: -55px;
+  color: #4b2e2e;
+ font-family: 'Pacifico', cursive;
+
+}
+
+/* RASM */
+.card img {
+  width: 180px;
+  height: auto;
+  margin: 10px auto;
+  display: block;
+}
+
+/* NARX */
+.price {
+  font-size: 18px;
+  font-weight: bold;
+  color: #b46845;
+  margin: 10px 0;
+  margin-bottom: 10px;
+  margin-top: -45px;
+    font-family: 'Pacifico', cursive;
+
+}
+
+/* PASTKI QISM */
+.card-bottom {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+    font-family: 'Pacifico', cursive;
+
+}
+
+/* CHAP / O‘NG */
+.left, .right {
+  width: 50%;
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 10px;
+  font-size: 13px;
+    font-family: 'Pacifico', cursive;
+
+}
+
+.left p {
+  margin: 5px 0;
+    font-family: 'Pacifico', cursive;
+
+}
+.left {
+  font-family: 'Pacifico', cursive;
+}
+
+.right ul {
+  padding-left: 15px;
+  margin: 5px 0 0;
+    font-family: 'Pacifico', cursive;
+
+}
+
+.right li {
+  list-style: circle;
+  font-size: 13px;
+    font-family: 'Pacifico', cursive;
+
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* Har qatorida 4 ta card */
+  gap: 20px; /* Cardlar orasidagi masofa */
+  padding: 20px; /* Container ichki bo‘sh joyi */
+  justify-items: center; /* Cardlarni markazlash */
+}
+
+@media (max-width: 1200px) {
+  .cards-container {
+    grid-template-columns: repeat(3, 1fr); /* Katta ekranlarda 3 ta */
+  }
+}
+
+@media (max-width: 900px) {
+  .cards-container {
+    grid-template-columns: repeat(2, 1fr); /* O‘rta ekranlarda 2 ta */
+  }
+}
+
+@media (max-width: 600px) {
+  .cards-container {
+    grid-template-columns: 1fr; /* Kichik ekranlarda 1 ta card */
+  }
+}
+
+.neu-button {
+  background-color: #e0e0e0;
+  border-radius: 50px;
+  box-shadow: inset 4px 4px 10px #bcbcbc, inset -4px -4px 10px #ffffff;
+  color: #4d4d4d;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 15px 40px;
+  transition: all 0.2s ease-in-out;
+  border: 2px solid rgb(206, 206, 206);
+  margin-top: 30px;
+}
+
+.neu-button:hover {
+  box-shadow: inset 2px 2px 5px #bcbcbc, inset -2px -2px 5px #ffffff, 2px 2px 5px #bcbcbc, -2px -2px 5px #ffffff;
+}
+
+.neu-button:focus {
+  outline: none;
+  box-shadow: inset 2px 2px 5px #bcbcbc, inset -2px -2px 5px #ffffff, 2px 2px 5px #bcbcbc, -2px -2px 5px #ffffff;
+}
+
+/* Telefonlar uchun maxsus sozlama */
+@media (max-width: 600px) {
+    .card {
+        width: 90%;       /* Telefonda ekran kengligini ko'proq egallaydi */
+    }
+    
+    #myVideo {
+        height: 50vh;     /* Telefonda video balandligini biroz kamaytirish */
+    }
+}
+
